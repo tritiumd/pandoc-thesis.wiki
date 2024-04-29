@@ -4,6 +4,7 @@
 
 - content_type: 2
 - second_content_type: 3
+- frame_type: 2
 
 #### Meta (trên đàu file MD)
 
