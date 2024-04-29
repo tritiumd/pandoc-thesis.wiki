@@ -15,7 +15,6 @@ Ví dụ
 university: Đại học Quốc gia Hà Nội # Tên đại học
 collage: Trường Đại học Khoa học Tự nhiên # Tên trường
 faculty: Khoa Toán - Cơ - Tin học # Tên khoa
-subject: Khóa luận tốt nghiệp # Tên môn học
 major: Toán tin `\\`{=latex} (Chương trình đào tạo chuẩn) # Ngành học
 title: Abcxyz # Tên đề tài tên dài quá thì dùng `\\`{=latex} để xuống dòng
 subtitle: Khóa luận tốt nghiệp đại học hệ chính quy # Tên phụ
