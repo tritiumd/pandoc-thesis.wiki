@@ -17,6 +17,6 @@ Chỉ ghi những gì không có trong readme
 
 ## Trích dẫn
 - Các trang có tool cite của các bài báo chọn `Export citation to BibTeX`
-- Các trang không có theo hướng dẫn sau [Enter bibtex Bibliography management with bibtex - Overleaf](https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex)
+- Các trang không có theo hướng dẫn sau [Enter bibtex - Bibliography management with bibtex - Overleaf](https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex)
 - Tập hợp và thêm vào các file bib và list các file này trong mục bibliography ở file config.yaml
 - Trích dẫn như trong ví dụ ở file main.md
